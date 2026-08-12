@@ -141,3 +141,11 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# SvelteKit build output
+build/
+.vercel/
+.netlify/
+
+# ffmpeg.wasm core, copied from node_modules by scripts/copy-ffmpeg.mjs
+static/ffmpeg/
